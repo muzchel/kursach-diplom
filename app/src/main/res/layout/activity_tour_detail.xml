@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1FFF1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- 🔥 Главное фото тура -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPagerTour"
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Название тура -->
+        <TextView
+            android:id="@+id/textDestinationDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Горы Кавказа"
+            android:textColor="#1B5E20"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <!-- Даты -->
+        <TextView
+            android:id="@+id/textDates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 01.05.2025 - 10.05.2025"
+            android:textColor="#2E7D32"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:paddingBottom="12dp" />
+
+        <!-- Цена -->
+        <TextView
+            android:id="@+id/textPriceDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💸 25 000 ₽"
+            android:textColor="#388E3C"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="20dp" />
+
+        <!-- Красивая карточка с описанием -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/textDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Описание тура: удивительное путешествие по Кавказу..."
+                android:textColor="#4CAF50"
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Кнопка забронировать -->
+        <Button
+            android:id="@+id/buttonBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Забронировать тур"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:padding="14dp"
+            android:layout_marginBottom="12dp"
+            android:elevation="6dp" />
+
+        <!-- Кнопка Назад -->
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Назад"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="#4CAF50"
+            android:backgroundTint="#E8F5E9"
+            android:padding="12dp"
+            android:elevation="2dp" />
+
+    </LinearLayout>
+</ScrollView>
